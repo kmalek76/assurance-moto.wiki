@@ -1,0 +1,3 @@
+AMV a été créé en 1974 par Franck Allard, sous le nom d’Assurance Moto Verte, afin d'apporter une solution d’assurance moto au juste prix correspondant à la réalité des risques de la pratique de la moto tout-terrain. En effet, face aux solutions d'assurance rigides existantes ne faisant aucune distinction entre les différents usages deux-roues, AMV a développé des garanties d'assurances et des tarifs personnalisés aux possesseurs de deux-roues grâce à une segmentation intégrant de multiples critères.  Pionnier de l'assurance immédiate en ligne, AMV a étendu son offre à toutes les motos et scooters et occupe la place de leader de l'assurance spécialisée 2-roues.
+
+[assurance moto](https://www.amv.fr/moto/assurance-moto/devis-assurance-moto.aspx)
